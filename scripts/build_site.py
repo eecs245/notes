@@ -62,7 +62,7 @@ def main() -> int:
         )
 
     env = os.environ.copy()
-    preload = json.dumps(str(ROOT / "scripts" / "limit-render-fetch.cjs"))
+    preload = json.dumps(str(ROOT / "scripts" / "render-local-assets.cjs"))
     env["NODE_OPTIONS"] = f'{env.get("NODE_OPTIONS", "")} --require {preload}'.strip()
     subprocess.run(
         ["npx", "myst", "build", "--html", "--force", "--ci"],
