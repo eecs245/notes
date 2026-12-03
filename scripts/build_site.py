@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -60,9 +61,13 @@ def main() -> int:
             check=True,
         )
 
+    env = os.environ.copy()
+    preload = json.dumps(str(ROOT / "scripts" / "limit-render-fetch.cjs"))
+    env["NODE_OPTIONS"] = f'{env.get("NODE_OPTIONS", "")} --require {preload}'.strip()
     subprocess.run(
         ["npx", "myst", "build", "--html", "--force", "--ci"],
         cwd=ROOT,
+        env=env,
         text=True,
         check=True,
     )
