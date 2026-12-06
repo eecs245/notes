@@ -3,3 +3,6 @@
 ```{anywidget} ./font-preference.js
 :css: ../custom.css
 ```
+
+```{anywidget} ./outline-location.js
+```

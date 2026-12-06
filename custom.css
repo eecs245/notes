@@ -222,7 +222,7 @@ div.bd-content a:hover:not(nav a):not(.sidebar a) {
 :is(html.dark, html[data-theme="dark"]) .bd-sidebar .current-page,
 :is(html.dark, html[data-theme="dark"]) .bd-toc .active,
 :is(html.dark, html[data-theme="dark"]) .bd-toc a.active,
-:is(html.dark, html[data-theme="dark"]) li.myst-outline-item.myst-outline-item-active {
+:is(html.dark, html[data-theme="dark"]) li.myst-outline-item:has(> a[aria-current="location"]) {
   color: var(--notes-dark-accent-strong) !important;
   background-color: var(--notes-dark-accent-soft) !important;
   border-left-color: var(--notes-dark-accent) !important;
@@ -230,7 +230,7 @@ div.bd-content a:hover:not(nav a):not(.sidebar a) {
 
 :is(html.dark, html[data-theme="dark"]) .bd-toc .toc-entry > .nav-link.active,
 :is(html.dark, html[data-theme="dark"]) .bd-toc nav a.active,
-:is(html.dark, html[data-theme="dark"]) li.myst-outline-item-active > a {
+:is(html.dark, html[data-theme="dark"]) li.myst-outline-item > a[aria-current="location"] {
   color: var(--notes-dark-accent-strong) !important;
   border-left-color: var(--notes-dark-accent) !important;
   background-color: var(--notes-dark-accent-soft) !important;
@@ -337,6 +337,21 @@ span.activity-toc-heading,
   border: 0 !important;
 }
 
+/* Use the reading position for the sidebar highlight after the widget mounts. */
+.myst-outline-list[data-notes-track-location] > li {
+  background-color: transparent;
+  border-left-color: var(--myst-color-border-strong);
+}
+
+.myst-outline-list[data-notes-track-location] > li:hover {
+  border-left-color: var(--myst-color-active);
+}
+
+.myst-outline-list[data-notes-track-location] > li:has(> a[aria-current="location"]) {
+  background-color: var(--myst-color-active-surface);
+  border-left-color: var(--myst-color-active);
+}
+
 /* Bold all TOC links and normalize color (prevent graying of deeper headings) */
 .bd-toc li a,
 li.myst-outline-item a {
@@ -408,8 +423,7 @@ li.myst-outline-item:has(a[href^="#activity-"]):hover {
   border-left-color: #155724 !important;
 }
 
-li.myst-outline-item.myst-outline-item-active:has(a[href^="#activity-"]),
-li.myst-outline-item:has(a[href^="#activity-"]).myst-outline-item-active {
+li.myst-outline-item:has(> a[href^="#activity-"][aria-current="location"]) {
   background-color: #c3e6cb !important;
   border-left-color: #155724 !important;
 }
@@ -423,8 +437,7 @@ li.myst-outline-item:has(a[href^="#activity-"]).myst-outline-item-active {
   border-left-color: var(--notes-dark-activity) !important;
 }
 
-:is(html.dark, html[data-theme="dark"]) li.myst-outline-item.myst-outline-item-active:has(a[href^="#activity-"]),
-:is(html.dark, html[data-theme="dark"]) li.myst-outline-item:has(a[href^="#activity-"]).myst-outline-item-active {
+:is(html.dark, html[data-theme="dark"]) li.myst-outline-item:has(> a[href^="#activity-"][aria-current="location"]) {
   background-color: rgba(216, 191, 122, 0.22) !important;
   border-left-color: var(--notes-dark-activity) !important;
 }
