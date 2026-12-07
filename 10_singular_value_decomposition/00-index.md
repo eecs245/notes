@@ -48,5 +48,6 @@ $$\frac{1}{n}\sum_{i=1}^n \lVert \tilde x_i - (\tilde x_i \cdot \vec v)\vec v \r
 $$\text{PC}_j = \tilde X\vec v_j = \sigma_j\vec u_j \qquad \tilde XV = U\Sigma \qquad \text{Var}(\text{PC}_j) = \frac{\sigma_j^2}{n} \qquad \text{total variance} = \sum_j \frac{\sigma_j^2}{n}$$
 
 - **Recipe:** center, then take the SVD $\tilde X = U\Sigma V^T$; $V$'s columns are the directions, best first. The PCs are uncorrelated: mean 0, and $\text{PC}_i \cdot \text{PC}_j = \sigma_i\sigma_j\,\vec u_i \cdot \vec u_j = 0$ ($i \ne j$).
+- The **standard deviation** of $\text{PC}_j$, $\sigma_j/\sqrt{n}$, measures the visual spread along $\vec v_j$.
 - Proportion explained by PC $j$: $\sigma_j^2 / \sum_{i=1}^r \sigma_i^2$ (sum over $j \le k$ for $k$ PCs; a scree plot helps pick $k$).
 - PCA is unsupervised and **scale-sensitive**: a big-spread feature (e.g. in grams) dominates PC 1.
