@@ -782,7 +782,7 @@ html[data-notes-appearance="paper"] article .notes-original-colors {
    keeps raster plots, 3D shading, labels, and slider redraws in agreement. */
 :is(html.dark, html[data-theme="dark"]) article :is(
   .js-plotly-plot, [data-name="safe-output-image"], [data-name="safe-output-svg"],
-  .course-caption .jp-RenderedSVG, .notes-diagram img
+  .course-caption .jp-RenderedSVG, .notes-diagram img, img.notes-diagram
 ) {
   filter: url(#notes-dark-diagram-colors);
 }

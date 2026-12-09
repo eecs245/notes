@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="313" viewBox="0 0 380 313">
+  <title>Regression error and orthogonal projection onto a line</title>
+  <desc>The unit vector v spans the line. The point (1, 1) is the tip of x. The projection p and the error vector e form a right triangle with x. The dashed vertical segment is the regression error.</desc>
+  <defs>
+    <marker id="axis-arrow" viewBox="0 0 8 8" refX="7.6" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0,0 L 8,4 L 0,8 Z" fill="#737783"/>
+    </marker>
+    <marker id="x-arrow" viewBox="0 0 11 10" refX="10.8" refY="5" markerWidth="11" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0,0 L 11,5 L 0,10 Z" fill="#a85b00"/>
+    </marker>
+    <marker id="v-arrow" viewBox="0 0 11 10" refX="10.8" refY="5" markerWidth="11" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0,0 L 11,5 L 0,10 Z" fill="#2464ba"/>
+    </marker>
+    <marker id="p-arrow" viewBox="0 0 11 10" refX="10.8" refY="5" markerWidth="11" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0,0 L 11,5 L 0,10 Z" fill="#007659"/>
+    </marker>
+    <marker id="e-arrow" viewBox="0 0 11 10" refX="10.8" refY="5" markerWidth="11" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0,0 L 11,5 L 0,10 Z" fill="#c21856"/>
+    </marker>
+  </defs>
+  <!-- Each unit is 120 px in both directions. The origin is (160, 171). -->
+  <g fill="none" stroke="#737783" stroke-width="1.2">
+    <path d="M 23,171 H 345" marker-end="url(#axis-arrow)"/>
+    <path d="M 160,291 V 23" marker-end="url(#axis-arrow)"/>
+  </g>
+  <path d="M 34,76.5 L 325,294.75" fill="none" stroke="#737783" stroke-width="1.65"/>
+  <path d="M 280,51 V 261" fill="none" stroke="#737783" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="280" cy="261" r="2.9" fill="#545965"/>
+
+  <g fill="none" stroke-width="3">
+    <path d="M 160,171 L 256,243" stroke="#2464ba" stroke-dasharray="5 3.5" marker-end="url(#v-arrow)"/>
+    <path d="M 160,171 L 280,51" stroke="#a85b00" marker-end="url(#x-arrow)"/>
+    <path d="M 160,171 L 179.2,185.4" stroke="#007659" marker-end="url(#p-arrow)"/>
+    <path d="M 179.2,185.4 L 280,51" stroke="#c21856" marker-end="url(#e-arrow)"/>
+  </g>
+  <path d="M 188.8,192.6 L 196,183 L 186.4,175.8" fill="none" stroke="#545965" stroke-width="1.3"/>
+  <path d="M 168,200 L 171.5,187" fill="none" stroke="#007659" stroke-width="1.2"/>
+  <circle cx="160" cy="171" r="2.3" fill="#545965"/>
+  <circle cx="280" cy="51" r="3.6" fill="#a85b00"/>
+
+  <g font-family="Palatino, Georgia, serif" font-size="16" fill="#383d47">
+    <text x="352" y="176" font-style="italic">x</text>
+    <text x="156" y="16" font-style="italic">y</text>
+    <text x="144" y="194">0</text>
+    <text x="29" y="65" font-style="italic">y = −¾x</text>
+    <text x="280" y="36" text-anchor="middle">(1, 1)</text>
+    <text x="293" y="132">vertical</text>
+    <text x="293" y="151">error</text>
+  </g>
+  <g font-family="Palatino, Georgia, serif" font-size="19" font-weight="bold" font-style="italic">
+    <g fill="#a85b00" transform="translate(204 106)">
+      <text>x</text>
+      <path d="M 0,-13 H 10 l -2.6,-2.2" stroke="#a85b00" fill="none"/>
+    </g>
+    <g fill="#2464ba" transform="translate(222 243)">
+      <text>v</text>
+      <path d="M 0,-13 H 10 l -2.6,-2.2" stroke="#2464ba" fill="none"/>
+    </g>
+    <g fill="#007659" transform="translate(163 218)">
+      <text>p</text>
+      <path d="M 0,-13 H 10 l -2.6,-2.2" stroke="#007659" fill="none"/>
+    </g>
+    <g fill="#c21856" transform="translate(239 134)">
+      <text>e</text>
+      <path d="M 0,-13 H 10 l -2.6,-2.2" stroke="#c21856" fill="none"/>
+    </g>
+  </g>
+</svg>
